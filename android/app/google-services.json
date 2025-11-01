@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "712893334357",
+    "project_id": "storez-fd575",
+    "storage_bucket": "storez-fd575.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712893334357:android:64eccf0b0bcd9e4c3725dc",
+        "android_client_info": {
+          "package_name": "com.example.storez"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDu9nugA3GlXKdisYd6MK2u59B9Fe3VPZ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
